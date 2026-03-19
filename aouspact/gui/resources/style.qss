@@ -1,0 +1,143 @@
+* {
+    font-family: "Microsoft YaHei UI", sans-serif;
+}
+
+QMainWindow {
+    background-color: rgba(240, 245, 250, 0.92);
+}
+
+QGroupBox {
+    background-color: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(0, 120, 212, 0.3);
+    border-radius: 8px;
+    margin-top: 3ex;
+    padding: 10px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 5px;
+    color: #0078D4;
+    font-weight: bold;
+}
+
+QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #42A5F5, stop:1 #1976D2);
+    color: white;
+    border: 1px solid #1565C0;
+    border-radius: 5px;
+    padding: 10px 20px;
+    min-height: 28px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #64B5F6, stop:1 #2196F3);
+    border: 1px solid #1976D2;
+}
+
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #1976D2, stop:1 #0D47A1);
+}
+
+QPushButton:disabled {
+    background: rgba(200, 200, 200, 0.8);
+    color: #888;
+    border: 1px solid #ccc;
+}
+
+QSlider::groove:horizontal {
+    border: 1px solid #999999;
+    height: 8px;
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #B1B1B1, stop:1 #c4c4c4);
+    margin: 2px 0;
+    border-radius: 4px;
+}
+
+QSlider::handle:horizontal {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #b4b4b4, stop:1 #8f8f8f);
+    border: 1px solid #5c5c5c;
+    width: 18px;
+    margin: -5px 0;
+    border-radius: 9px;
+}
+
+QSpinBox {
+    background-color: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(0, 120, 212, 0.5);
+    border-radius: 4px;
+    padding: 4px;
+    min-height: 24px;
+    font-size: 13px;
+}
+
+QMenuBar {
+    background-color: rgba(255, 255, 255, 0.5);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+QMenu {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(0, 120, 212, 0.3);
+}
+
+QDockWidget::title {
+    background: rgba(255, 255, 255, 0.6);
+    padding: 6px;
+    border-bottom: 1px solid rgba(0, 120, 212, 0.3);
+}
+
+QTextEdit {
+    background-color: rgba(255, 255, 255, 0.6);
+    border: 1px solid rgba(0, 120, 212, 0.3);
+    border-radius: 5px;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 12px;
+    color: #333333;
+}
+
+QLabel {
+    font-size: 13px;
+    color: #1A1A2E;
+}
+
+QCheckBox {
+    font-size: 13px;
+    color: #333333;
+    spacing: 8px;
+}
+
+QCheckBox::indicator {
+    width: 20px;
+    height: 20px;
+    border: 1px solid rgba(0, 120, 212, 0.5);
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+QCheckBox::indicator:checked {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #42A5F5, stop:1 #1976D2);
+    border: 1px solid #1565C0;
+}
+
+QStatusBar {
+    background-color: rgba(255, 255, 255, 0.7);
+    border-top: 1px solid rgba(0, 120, 212, 0.2);
+    font-size: 12px;
+    color: #555555;
+}
+
+QMenu::item:selected {
+    background-color: rgba(0, 120, 212, 0.15);
+}
+
+QMenuBar::item:selected {
+    background-color: rgba(0, 120, 212, 0.15);
+}
+
+QSlider::sub-page:horizontal {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #42A5F5, stop:1 #1976D2);
+    border-radius: 4px;
+}
